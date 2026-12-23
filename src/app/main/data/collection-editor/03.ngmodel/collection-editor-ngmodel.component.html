@@ -22,7 +22,7 @@
       up/down arrow buttons on every row are the keyboard alternative, since cdk drag &amp; drop provides none.
     </p>
 
-    <p class="demo-log" role="status">{{ removalLog }}</p>
+    <output class="demo-log">{{ removalLog }}</output>
 
     <o-collection-editor class="collection-editor-example" attr="ngModelGroups" [(ngModel)]="groups"
       [create-group]="createGroup" [create-item]="createItem" [remove-group-handler]="removeGroupHandler"

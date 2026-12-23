@@ -32,13 +32,13 @@ const COLLECTION_EDITOR_NATIVE_CONTROLS_HTML_DATA = `
     <ng-template oCollectionGroupFields let-group let-key="key" let-notifyChange="notifyChange">
       <!-- Plain native <input>, no o-text-input. Standalone because there is no
            surrounding <form>/ngForm for NgModel to register into. -->
-      <input class="native-field" [name]="'phaseName_' + key" placeholder="Phase name"
+      <input class="native-field" [name]="'phaseName_' + key" placeholder="Phase name" aria-label="Phase name"
         [(ngModel)]="group.name" [ngModelOptions]="{ standalone: true }" (ngModelChange)="notifyChange()" />
     </ng-template>
 
     <ng-template oCollectionItem let-item let-key="key" let-notifyChange="notifyChange">
       <div class="native-task-row">
-        <textarea class="native-field" rows="1" [name]="'taskText_' + key" placeholder="Task"
+        <textarea class="native-field" rows="1" [name]="'taskText_' + key" placeholder="Task" aria-label="Task"
           [(ngModel)]="item.text" [ngModelOptions]="{ standalone: true }" (ngModelChange)="notifyChange()"></textarea>
 
         <mat-form-field appearance="outline" class="native-priority">
