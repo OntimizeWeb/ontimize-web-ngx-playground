@@ -1,22 +1,22 @@
 <example-comp #ex2 comp-name="GALLERYEXAMPLES.TEXT" comp-desc="GALLERYEXAMPLES.TEXT.DESC" [files]="files"
   (showSource)="onShowSource('gallery1',ex2)">
   <div class="o-flex-row-wrap">
-    <o-column class="o-flex" title="GALLERY.NORMAL">
+    <o-column class="gallery-example-item" title="GALLERY.NORMAL">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions1"></o-gallery>
     </o-column>
-    <o-column class="o-flex" title="GALLERY.ONLYIMAGE">
+    <o-column class="gallery-example-item" title="GALLERY.ONLYIMAGE">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions2"></o-gallery>
     </o-column>
-    <o-column class="o-flex" title="GALLERY.ONLYIMAGEANDPREVIEW">
+    <o-column class="gallery-example-item" title="GALLERY.ONLYIMAGEANDPREVIEW">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions3"></o-gallery>
     </o-column>
-    <o-column class="o-flex" title="GALLERY.ONLYTHUMB">
+    <o-column class="gallery-example-item" title="GALLERY.ONLYTHUMB">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions4"></o-gallery>
     </o-column>
-    <o-column class="o-flex" title="GALLERY.NOTHINGPREV">
+    <o-column class="gallery-example-item" title="GALLERY.NOTHINGPREV">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions5"></o-gallery>
     </o-column>
-    <o-column class="o-flex" title="GALLERY.AUTOPLAYPREV">
+    <o-column class="gallery-example-item" title="GALLERY.AUTOPLAYPREV">
       <o-gallery [gallery-images]="galleryImages" [gallery-options]="galleryOptions6"></o-gallery>
     </o-column>
   </div>
