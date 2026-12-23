@@ -1,0 +1,16 @@
+// Replaces the v15 flex-layout directives `fxFlex fxFlex.lg="50" fxFlex.xl="30"`:
+// one row below lg, two galleries per row on lg (1280px) and three per row on xl (1920px).
+.gallery-example-item {
+  flex: 1 1 0%;
+  min-width: 0;
+  box-sizing: border-box;
+
+  @media (min-width: 1280px) {
+    flex: 1 1 100%;
+    max-width: 50%;
+  }
+
+  @media (min-width: 1920px) {
+    max-width: 30%;
+  }
+}
